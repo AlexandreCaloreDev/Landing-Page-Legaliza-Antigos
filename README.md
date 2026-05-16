@@ -10,9 +10,7 @@ Este repositório reúne projetos pessoais e trabalhos freelance desenvolvidos c
 
 ## Tecnologias
 
-- **Front-end**: HTML, CSS, JavaScript, React 
-- **Back-end**: Node.js, Python, PHP
-- **Banco de Dados**: MySQL, SQLite
+- **Front-end**: HTML, CSS
 - **Versionamento**: Git/GitHub  
 
 ## Estrutura
